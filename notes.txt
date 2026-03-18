@@ -1,1 +1,2 @@
 one line of text
+add one more text line
